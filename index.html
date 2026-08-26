@@ -1,0 +1,482 @@
+"<!DOCTYPE html>
+<html>
+<head>
+    <title>FRESHWRAPS Shawarma</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0d0d0d;
+            color: white;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background: #111;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #333;
+        }
+
+        .nav-logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .nav-logo span {
+            color: #ffb000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #ffb000;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(#000000cc, #000000cc);
+        }
+
+        /* LOGO */
+        .logo {
+            width: 150px;
+            height: 150px;
+            border: 5px solid #ffb000;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 25px;
+            box-shadow: 0 0 25px #ffb00055;
+        }
+
+        .logo-main {
+            font-size: 25px;
+            font-weight: bold;
+            color: #ffb000;
+        }
+
+        .logo-small {
+            font-size: 15px;
+            letter-spacing: 3px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin: 10px 0;
+        }
+
+        .hero h1 span {
+            color: #ffb000;
+        }
+
+        .tagline {
+            font-size: 20px;
+            color: #ddd;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        /* BUTTONS */
+        .button {
+            display: inline-block;
+            padding: 15px 28px;
+            margin: 8px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 17px;
+        }
+
+        .order-button {
+            background: #ffb000;
+            color: #111;
+        }
+
+        .call-button {
+            border: 2px solid white;
+            color: white;
+        }
+
+        .button:hover {
+            transform: scale(1.05);
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 70px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 35px;
+            margin-bottom: 40px;
+        }
+
+        .section-title span {
+            color: #ffb000;
+        }
+
+        /* MENU */
+        .menu {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .food {
+            background: #181818;
+            border: 1px solid #333;
+            border-radius: 18px;
+            padding: 25px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .food:hover {
+            transform: translateY(-5px);
+            border-color: #ffb000;
+        }
+
+        .food-icon {
+            font-size: 55px;
+        }
+
+        .food h3 {
+            font-size: 23px;
+        }
+
+        .price {
+            color: #ffb000;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* ABOUT */
+        .about {
+            max-width: 700px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .about p {
+            color: #ccc;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        /* CONTACT */
+        .contact {
+            background: #151515;
+            text-align: center;
+        }
+
+        .contact-box {
+            max-width: 600px;
+            margin: auto;
+            background: #202020;
+            padding: 30px;
+            border-radius: 20px;
+        }
+
+        .contact-box p {
+            font-size: 18px;
+            margin: 18px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 30px 20px;
+            color: #888;
+        }
+
+        footer strong {
+            color: #ffb000;
+        }
+
+        /* PHONE */
+        @media (max-width: 600px) {
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .logo {
+                width: 130px;
+                height: 130px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+
+        <div class="nav-logo">
+            FRESH<span>WRAPS</span>
+        </div>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </nav>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="logo">
+            <div class="logo-main">FRESH</div>
+            <div class="logo-small">WRAPS</div>
+            <div>🌯</div>
+        </div>
+
+        <h1>
+            FRESH<span>WRAPS</span> Shawarma
+        </h1>
+
+        <p class="tagline">
+            Made to satisfy your cravings.
+        </p>
+
+        <p>
+            Fresh food. Great taste. Made with love. ❤️
+        </p>
+
+        <div>
+
+            <a
+                class="button order-button"
+                href="https://wa.me/2349112118011?text=Hello%20FRESHWRAPS!%20I%20would%20like%20to%20place%20an%20order."
+            >
+                🌯 Order Now
+            </a>
+
+            <a
+                class="button call-button"
+                href="tel:+2349112118011"
+            >
+                📞 Call Us
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- MENU -->
+    <section id="menu">
+
+        <h2 class="section-title">
+            Our <span>Menu</span> 🌯
+        </h2>
+
+        <div class="menu">
+
+            <div class="menu-grid">
+
+                <div class="food">
+
+                    <div class="food-icon">🌯</div>
+
+                    <h3>Chicken Shawarma</h3>
+
+                    <p class="price">₦4,000</p>
+
+                    <a
+                        class="button order-button"
+                        href="https://wa.me/2349112118011?text=Hello%20FRESHWRAPS!%20I%20want%20to%20order%20Chicken%20Shawarma."
+                    >
+                        Order
+                    </a>
+
+                </div>
+
+
+                <div class="food">
+
+                    <div class="food-icon">🌯</div>
+
+                    <h3>Beef Shawarma</h3>
+
+                    <p class="price">₦4,000</p>
+
+                    <a
+                        class="button order-button"
+                        href="https://wa.me/2349112118011?text=Hello%20FRESHWRAPS!%20I%20want%20to%20order%20Beef%20Shawarma."
+                    >
+                        Order
+                    </a>
+
+                </div>
+
+
+                <div class="food">
+
+                    <div class="food-icon">🍟</div>
+
+                    <h3>Fries</h3>
+
+                    <p class="price">₦4,500</p>
+
+                    <a
+                        class="button order-button"
+                        href="https://wa.me/2349112118011?text=Hello%20FRESHWRAPS!%20I%20want%20to%20order%20Fries."
+                    >
+                        Order
+                    </a>
+
+                </div>
+
+
+                <div class="food">
+
+                    <div class="food-icon">🥤</div>
+
+                    <h3>Drink</h3>
+
+                    <p class="price">₦2,500 – ₦3,000</p>
+
+                    <a
+                        class="button order-button"
+                        href="https://wa.me/2349112118011?text=Hello%20FRESHWRAPS!%20I%20want%20to%20order%20a%20Drink."
+                    >
+                        Order
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about">
+
+        <div class="about">
+
+            <h2 class="section-title">
+                About <span>FRESHWRAPS</span>
+            </h2>
+
+            <p>
+                Welcome to FRESHWRAPS Shawarma.
+                We serve delicious, freshly prepared food
+                made to satisfy your cravings.
+            </p>
+
+            <p>
+                📍 Abuja &nbsp; | &nbsp; 🕐 8:00 AM – 9:00 PM
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">
+            Contact <span>Us</span>
+        </h2>
+
+        <div class="contact-box">
+
+            <p>📍 Abuja, Nigeria</p>
+
+            <p>🕐 Open: 8:00 AM – 9:00 PM</p>
+
+            <p>📞 +234 911 211 8011</p>
+
+            <a
+                class="button order-button"
+                href="https://wa.me/2349112118011?text=Hello%20FRESHWRAPS!"
+            >
+                💬 WhatsApp Us
+            </a>
+
+            <a
+                class="button call-button"
+                href="tel:+2349112118011"
+            >
+                📞 Call Now
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            <strong>FRESHWRAPS Shawarma</strong>
+        </p>
+
+        <p>
+            Made to satisfy your cravings. 🌯
+        </p>
+
+        <p>
+            © 2026 FRESHWRAPS. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>"""
